@@ -1,0 +1,9 @@
+langchain
+anthropic
+chromadb
+sentence-transformers
+fastapi
+uvicorn
+ragas
+python-dotenv
+pypdf
